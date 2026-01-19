@@ -1,0 +1,27 @@
+body{
+    /*font-family: 'Courier New', Courier, monospace;*/
+    font-family: 'Roboto', sans-serif;
+    background: #111111;
+    color: #0074d9;
+    margin: auto;
+    /*/border: 5px solid red;*/
+    text-align: center;
+}
+
+img{
+    border-radius: 50%;
+}
+#titulo, #contenido{
+    /*border: 3px solid #ffdc00;*/
+    padding: 1em;
+}
+
+#contenido{
+    margin-bottom: 2em;
+    color: #ff851b;
+}
+ /*
+.bordes{
+    border: 3px solid red;
+}
+*/
